@@ -4,8 +4,8 @@
    'args "https://git.sr.ht/~nullevoid/args"
    'base16 "https://github.com/andrewchambers/janet-base16.git"
    'base64 "https://github.com/Jakski/janet-base64.git"
-   'bigint "https://github.com/andrewchambers/janet-big.git"
    'bearimy "https://git.sr.ht/~pepe/bearimy"
+   'bigint "https://github.com/andrewchambers/janet-big.git"
    'bonzer "https://git.sr.ht/~pepe/bonzer"
    'capnp "https://github.com/HaoZeke/capnp-janet.git"
    'chidi "https://git.sr.ht/~pepe/chidi"
@@ -22,6 +22,7 @@
    'glfw "https://gitlab.com/jeannekamikaze/janet-glfw.git"
    'hemple "https://git.sr.ht/~pepe/hemple"
    'html "https://github.com/swlkr/janet-html.git"
+   'itf-janet "https://github.com/Mimosa-Grove/itf-janet.git"
    'j3blocks "https://codeberg.org/amano.kenji/j3blocks.git"
    'jaylib "https://github.com/janet-lang/jaylib.git"
    'jdn-loader "https://github.com/levitanong/jdn-loader.git"
@@ -65,6 +66,7 @@
    'shriek "https://git.sr.ht/~pepe/shriek"
    'spork "https://github.com/janet-lang/spork.git"
    'sqlite3 "https://github.com/janet-lang/sqlite3.git"
+   'stringx "https://github.com/yumaikas/janet-stringx.git"
    'tarray "https://github.com/janet-lang/tarray.git"
    'temple "https://git.sr.ht/~bakpakin/temple"
    'testament "https://github.com/pyrmont/testament.git"
@@ -74,5 +76,4 @@
    'tsort "https://github.com/Jakski/janet-tsort"
    'uri "https://github.com/andrewchambers/janet-uri.git"
    'utf8 "https://codeberg.org/amano.kenji/janet-utf8.git"
-   'x43bot "https://github.com/bakpakin/x43bot.git"
-   'stringx "https://github.com/yumaikas/janet-stringx.git"})
+   'x43bot "https://github.com/bakpakin/x43bot.git"})
