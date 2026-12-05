@@ -30,6 +30,8 @@
    'jennystats/json "https://github.com/jennystats/janet-json.git"
    'jennystats/kit "https://github.com/jennystats/janet-kit.git"
    'jennystats/num "https://github.com/jennystats/janet-num.git"
+   'jennystats/query "https://github.com/jennystats/janet-query.git"
+   'jennystats/rayforce "https://github.com/jennystats/janet-rayforce.git"
    'jennystats/stats "https://github.com/jennystats/janet-stats.git"
    'jennystats/xgboost "https://github.com/jennystats/janet-xgboost.git"
    'jermbox "https://git.sr.ht/~nullevoid/jermbox"
