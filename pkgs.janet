@@ -60,6 +60,7 @@
    'redis "https://github.com/andrewchambers/janet-redis.git"
    'repl-tools "https://codeberg.org/amano.kenji/janet-repl-tools.git"
    'rlrepl "https://github.com/andrewchambers/janet-rlrepl.git"
+   'row-runs "https://github.com/poyeshsoftware/row-runs.git"
    'set "https://github.com/MikeBeller/janet-set.git"
    'sh "https://github.com/andrewchambers/janet-sh.git"
    'shawn "https://git.sr.ht/~pepe/shawn"
