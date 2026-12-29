@@ -13,6 +13,8 @@
    'cmd "https://github.com/ianthehenry/cmd.git"
    'csv "https://git.sr.ht/~artemis/j-csv"
    'date "https://github.com/cosmictoast/janet-date.git"
+   'declarative-dsls "https://codeberg.org/veqq/declarative-dsls"
+   'deforester "https://codeberg.org/veqq/deforester"
    'eleanor "https://git.sr.ht/~pepe/eleanor"
    'filesystem "https://github.com/jeannekamikaze/janet-filesystem.git"
    'flock "https://github.com/andrewchambers/janet-flock.git"
@@ -76,4 +78,5 @@
    'tsort "https://github.com/Jakski/janet-tsort"
    'uri "https://github.com/andrewchambers/janet-uri.git"
    'utf8 "https://codeberg.org/amano.kenji/janet-utf8.git"
+   'varray "https://codeberg.org/veqq/varray"
    'x43bot "https://github.com/bakpakin/x43bot.git"})
